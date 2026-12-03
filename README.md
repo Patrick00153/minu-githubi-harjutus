@@ -7,7 +7,7 @@ See projekt on minu GitHubi harjutus.
 
 ## Kasutamine
 
-1. Ava projekti fail README.md.
+1. Ava fail README.md oma arvutis.
 
 2. Muuda faili sisu.
 
