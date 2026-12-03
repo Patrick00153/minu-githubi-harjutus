@@ -12,3 +12,7 @@ See projekt on minu GitHubi harjutus.
 2. Muuda faili sisu.
 
 3. Vaata tulemust ja salvesta muudatus.
+
+## Piirangud
+
+See on lihtne harjutus ja siin pole päris programmi.
